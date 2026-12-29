@@ -1,0 +1,6 @@
+.chat { display: flex; flex-direction: column; gap: 10px; min-height: 300px; max-height: 60vh; overflow-y: auto; }
+.bubble { max-width: 80%; padding: 10px 14px; border-radius: 12px; white-space: pre-wrap; }
+.bubble.user { align-self: flex-end; background: #2563eb; color: white; }
+.bubble.assistant { align-self: flex-start; background: #eef2ff; }
+.full { width: 100%; }
+.chat-input { flex: 1; }
